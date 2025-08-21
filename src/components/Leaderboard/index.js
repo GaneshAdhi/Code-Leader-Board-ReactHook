@@ -3,6 +3,8 @@ import Loader from 'react-loader-spinner'
 
 import {LeaderboardContainer, LoadingViewContainer} from './styledComponents'
 
+import LeaderboardTable from "../LeaderbordTable"
+
 const apiStatusConstants = {
   initial: 'INITIAL',
   inProgress: 'IN_PROGRESS',
